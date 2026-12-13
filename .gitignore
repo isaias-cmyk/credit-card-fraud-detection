@@ -44,3 +44,6 @@ models/*
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Generated runtime reports
+reports/data_quality_*.json

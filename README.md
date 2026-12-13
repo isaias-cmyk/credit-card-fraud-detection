@@ -45,7 +45,48 @@ DIO Python for Data course final challenge.
 
 ## Project Status
 
-Under development.
+
+## Data Engineering Results
+
+| Metric | Result |
+|---|---:|
+| Total transactions | 284,807 |
+| Dataset features and target | 31 |
+| Fraudulent transactions | 492 |
+| Fraud rate | 0.172749% |
+| Missing values | 0 |
+| Duplicate rows | 1,081 |
+| Data quality rules | 10 |
+| Critical quality failures | 0 |
+| Automated tests | 30 |
+| Core package coverage | 100% |
+
+Data quality status: **PASSED_WITH_WARNINGS**
+
+The duplicate records are preserved for further
+investigation during preprocessing.
+
+## Technical Documentation
+
+- [Data Ingestion and Quality](docs/data_quality.md)
+- [Data Quality Evidence](reports/evidence/data_quality_baseline.json)
+
+## Project Status
+
+- [x] Environment setup
+- [x] Python project architecture
+- [x] Data ingestion
+- [x] Data quality validation
+- [x] Initial automated testing
+- [ ] Exploratory data analysis
+- [ ] Data preprocessing
+- [ ] Imbalanced classification
+- [ ] Model training
+- [ ] Model evaluation
+- [ ] Model explainability
+- [ ] Interactive dashboard
+- [ ] CI/CD integration
+
 
 ## Author
 

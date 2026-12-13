@@ -1,0 +1,81 @@
+{
+    "generated_at": "2026-12-13T22:49:54.475247+00:00",
+    "status": "PASSED_WITH_WARNINGS",
+    "total_rules": 10,
+    "passed": 9,
+    "failed": 1,
+    "critical_failures": 0,
+    "warnings": 1,
+    "rules": [
+        {
+            "rule_id": "DQ01",
+            "description": "Dataset is not empty",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Total rows: 284807"
+        },
+        {
+            "rule_id": "DQ02",
+            "description": "Expected schema",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Missing: []; Unexpected: []; Unique columns: True"
+        },
+        {
+            "rule_id": "DQ03",
+            "description": "Real numeric data types",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Invalid columns: []"
+        },
+        {
+            "rule_id": "DQ04",
+            "description": "No missing values",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Missing values: 0"
+        },
+        {
+            "rule_id": "DQ05",
+            "description": "Valid target classes",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Invalid classes: 0"
+        },
+        {
+            "rule_id": "DQ06",
+            "description": "Non-negative transaction amount",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Negative amounts: 0"
+        },
+        {
+            "rule_id": "DQ07",
+            "description": "Non-negative transaction time",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Negative time values: 0"
+        },
+        {
+            "rule_id": "DQ08",
+            "description": "No duplicate records",
+            "passed": false,
+            "severity": "WARNING",
+            "details": "Duplicate rows: 1081"
+        },
+        {
+            "rule_id": "DQ09",
+            "description": "Both target classes are present",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Observed classes: [0.0, 1.0]"
+        },
+        {
+            "rule_id": "DQ10",
+            "description": "No infinite values",
+            "passed": true,
+            "severity": "CRITICAL",
+            "details": "Infinite values: 0"
+        }
+    ]
+}
