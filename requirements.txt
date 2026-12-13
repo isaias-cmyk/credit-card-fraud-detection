@@ -1,0 +1,20 @@
+
+# Data manipulation
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+imbalanced-learn
+
+# Testing and code quality
+pytest
+pytest-cov
+ruff
+
+# Jupyter integration
+ipykernel
