@@ -148,7 +148,68 @@ V17, V14 and V12 exhibited the strongest absolute Pearson correlations with the 
 
 Correlation does not imply causation or definitive model importance.
 
+## Data Preprocessing and Class Imbalance
+
+### Modeling Dataset
+
+Exact duplicate observations were removed from a
+separate modeling copy to reduce duplicate-related
+data leakage risks.
+
+| Metric | Original | Modeling |
+|---|---:|---:|
+| Transactions | 284,807 | 283,726 |
+| Fraudulent transactions | 492 | 473 |
+| Input features | 30 | 30 |
+| Duplicate rows | 1,081 | 0 |
+
+### Stratified Dataset Splitting
+
+| Dataset | Transactions | Frauds | Share |
+|---|---:|---:|---:|
+| Training | 170,235 | 284 | 60% |
+| Validation | 56,745 | 94 | 20% |
+| Test | 56,746 | 95 | 20% |
+
+No overlapping indices or feature hashes were
+detected across dataset partitions.
+
+### Preprocessing Pipeline
+
+A reusable scikit-learn ColumnTransformer implements:
+
+- Log1p transformation for transaction amounts.
+- StandardScaler for Amount, Time and PCA features.
+- Training-only preprocessing parameter estimation.
+- Preservation of all 30 input features.
+
+### Class Imbalance Strategies
+
+Eight training configurations were prepared:
+
+| Strategy | Training rows | Minority proportion |
+|---|---:|---:|
+| Original | 170,235 | 0.167% |
+| Class Weight | 170,235 | 0.167% |
+| Undersampling 0.1 | 3,124 | 9.091% |
+| Undersampling 1.0 | 568 | 50% |
+| Oversampling 0.1 | 186,946 | 9.091% |
+| Oversampling 1.0 | 339,902 | 50% |
+| SMOTE 0.1 | 186,946 | 9.091% |
+| SMOTE 1.0 | 339,902 | 50% |
+
+![Resampling Comparison](reports/figures/08_resampling_comparison.png)
+
+All resampling operations were restricted to
+training data.
+
+The most effective strategy will be determined
+through predictive model evaluation.
+
+[Detailed Preprocessing Documentation](docs/data_preprocessing.md)
+
 ## Engineering Quality
+
 
 | Metric | Result |
 |---|---:|
@@ -156,11 +217,17 @@ Correlation does not imply causation or definitive model importance.
 | Core Python package coverage | 100% |
 | Minimum coverage requirement | 95% |
 | Ruff lint | Passed |
-| Formatted files | 13 |
+| Formatted files | 14 |
 | EDA reconciliation | Passed |
-| Graphical evidence files | 7 |
-| Distinct graphical evidence hashes | 7 |
+| Preprocessing reconciliation | Passed |
+| Preprocessing warning diagnostic | Zero warnings |
+| Feature overlap validation | Passed |
+| Resampling configurations validated | 6 |
+| Graphical evidence files | 8 |
+| Distinct graphical evidence hashes | 8 |
 | Structured EDA evidence files | 9 |
+| Structured preprocessing evidence files | 6 |
+| Total CSV evidence files | 15 |
 | Original dataset integrity | Preserved |
 
 The coverage result refers to the existing core Python package, not the complete notebook.
@@ -237,6 +304,7 @@ An internet connection is required to load the public dataset.
 - [Data Quality Baseline Evidence](reports/evidence/data_quality_baseline.json)
 - [Structured Analytical Evidence](reports/evidence/)
 - [Graphical Evidence](reports/figures/)
+- [Data Preprocessing and Class Imbalance](docs/data_preprocessing.md)
 
 ## Project Status
 
@@ -246,8 +314,9 @@ An internet connection is required to load the public dataset.
 - [x] Data quality validation
 - [x] Initial automated testing
 - [x] Exploratory data analysis
-- [ ] Data preprocessing
-- [ ] Imbalanced classification experiments
+- [x] Data preprocessing
+- [x] Class imbalance strategy preparation
+- [ ] Predictive evaluation of class imbalance strategies
 - [ ] Logistic Regression baseline
 - [ ] Random Forest
 - [ ] XGBoost
@@ -259,13 +328,27 @@ An internet connection is required to load the public dataset.
 - [ ] Interactive dashboard
 - [ ] CI/CD integration
 
+
 ## Current Limitations
 
-Machine learning models have not yet been trained.
+Machine learning classifiers have not yet been trained.
 
-The current release focuses on data ingestion, data quality, exploratory analysis and reproducible engineering foundations.
+The current release focuses on data ingestion,
+data quality, exploratory analysis, feature
+engineering, preprocessing and class imbalance
+strategy preparation.
 
-Predictive performance metrics will be reported after model training and independent evaluation.
+Random stratified splitting is used for the
+initial experimental design.
+
+Predictive performance metrics will be reported
+after model training and independent evaluation.
+
+The reported test coverage applies to the existing
+core Python package. Notebook preprocessing
+operations are validated through assertions
+and reconciliation controls.
+
 
 ## Author
 
