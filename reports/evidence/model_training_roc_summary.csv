@@ -1,0 +1,18 @@
+Model,Strategy,ROC AUC
+Random Forest,Original,0.972819112317786
+XGBoost,Original,0.9720380140141374
+XGBoost,Oversampling 0.1,0.9706319619529353
+XGBoost,Weight 10,0.9701915085159339
+XGBoost,Weight 100,0.9697068313379757
+XGBoost,Full Class Weight,0.9668166079958778
+Logistic Regression,Undersampling 0.1,0.9665431907269482
+Logistic Regression,Original,0.9663180346105701
+Logistic Regression,Oversampling 0.1,0.9658429345484879
+Logistic Regression,Undersampling 1.0,0.9657718573257613
+Logistic Regression,Class Weight,0.9616073142124023
+Logistic Regression,Oversampling 1.0,0.9614914498889617
+Logistic Regression,SMOTE 1.0,0.9606674423504571
+Logistic Regression,SMOTE 0.1,0.9601300910351811
+Random Forest,Oversampling 0.1,0.9424036945884038
+Random Forest,Class Weight,0.9354827260753317
+Random Forest,Balanced Subsample,0.9263597720571308

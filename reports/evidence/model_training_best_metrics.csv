@@ -1,0 +1,12 @@
+Metric,Model,Strategy,Score,TP,FN,FP
+Accuracy,XGBoost,Weight 10,0.9994713190589479,72,22,8
+Accuracy,Random Forest,Balanced Subsample,0.9994713190589479,69,25,5
+Accuracy,Random Forest,Oversampling 0.1,0.9994713190589479,68,26,4
+Precision,Random Forest,Oversampling 0.1,0.9444444444444444,68,26,4
+Recall,Logistic Regression,Class Weight,0.8404255319148937,79,15,1343
+Recall,Logistic Regression,Oversampling 1.0,0.8404255319148937,79,15,1344
+Recall,Logistic Regression,SMOTE 1.0,0.8404255319148937,79,15,1472
+Recall,Logistic Regression,Undersampling 1.0,0.8404255319148937,79,15,1660
+F1,XGBoost,Weight 10,0.8275862068965517,72,22,8
+ROC AUC,Random Forest,Original,0.972819112317786,68,26,5
+Average Precision,Random Forest,Class Weight,0.7963080816159596,73,21,12

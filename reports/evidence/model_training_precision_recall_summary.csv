@@ -1,0 +1,18 @@
+Model,Strategy,Average Precision
+Random Forest,Class Weight,0.7963080816159596
+XGBoost,Full Class Weight,0.7859107789628589
+XGBoost,Original,0.7856400635581833
+Random Forest,Oversampling 0.1,0.7845550608299077
+XGBoost,Oversampling 0.1,0.7842797834698079
+XGBoost,Weight 100,0.7842144360212607
+Random Forest,Balanced Subsample,0.7826653383733266
+Random Forest,Original,0.7774408600686197
+XGBoost,Weight 10,0.7772259938752157
+Logistic Regression,SMOTE 1.0,0.6999362144029774
+Logistic Regression,Oversampling 1.0,0.699033602444527
+Logistic Regression,Class Weight,0.6984495641059562
+Logistic Regression,Original,0.698044077342712
+Logistic Regression,SMOTE 0.1,0.6929023206797748
+Logistic Regression,Oversampling 0.1,0.6885932987240438
+Logistic Regression,Undersampling 0.1,0.6770849437510674
+Logistic Regression,Undersampling 1.0,0.6303291152053628

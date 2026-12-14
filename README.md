@@ -42,13 +42,21 @@ Therefore, the project prioritizes recall, precision, F1-score and precision-rec
 | Pandas | Data manipulation |
 | NumPy | Numerical transformations |
 | Jupyter Notebook | Exploratory analysis and experiments |
-| Scikit-learn | Machine learning |
-| Imbalanced-learn | Class imbalance experiments |
+| Scikit-learn | Machine learning and preprocessing |
+| Imbalanced-learn | Class imbalance strategies |
+| XGBoost | Gradient boosting classification |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
 | Pytest | Automated testing |
 | Ruff | Linting and formatting |
 | Git and GitHub | Version control |
+
+### Planned Technologies
+
+- SHAP
+- Streamlit
+- GitHub Actions integration
+
 
 ### Planned Technologies
 
@@ -63,7 +71,19 @@ Public Credit Card Fraud Detection dataset:
 
 https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
 
-The notebook loads the dataset directly from the official challenge URL.
+The dataset is available from the following public URL:
+
+https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+
+The project implements a reusable data ingestion
+pipeline for downloading, loading and validating
+the dataset.
+
+The raw dataset is stored locally and excluded from
+version control.
+
+SHA256 hashing is used to verify the integrity
+of the original dataset throughout the project.
 
 The raw dataset is not included in this repository.
 
@@ -203,13 +223,23 @@ Eight training configurations were prepared:
 All resampling operations were restricted to
 training data.
 
-The most effective strategy will be determined
-through predictive model evaluation.
+The prepared class imbalance strategies were evaluated
+through predictive modeling experiments.
+
+The results demonstrated that fully balanced training
+datasets can increase fraud recall while substantially
+increasing false positives.
+
+Partial resampling and class weighting were evaluated
+alongside the original training distribution.
+
+The final strategy will be selected after hyperparameter
+and decision threshold optimization, considering
+predictive performance and operational trade-offs.
 
 [Detailed Preprocessing Documentation](docs/data_preprocessing.md)
 
 ## Engineering Quality
-
 
 | Metric | Result |
 |---|---:|
@@ -217,22 +247,43 @@ through predictive model evaluation.
 | Core Python package coverage | 100% |
 | Minimum coverage requirement | 95% |
 | Ruff lint | Passed |
-| Formatted files | 14 |
+| Formatted files | 15 |
 | EDA reconciliation | Passed |
 | Preprocessing reconciliation | Passed |
 | Preprocessing warning diagnostic | Zero warnings |
 | Feature overlap validation | Passed |
 | Resampling configurations validated | 6 |
-| Graphical evidence files | 8 |
-| Distinct graphical evidence hashes | 8 |
+| Classification experiments validated | 17 |
+| ROC curves validated | 17 |
+| Precision-Recall curves validated | 17 |
+| Operational metrics reconciliation | Passed |
+| Pareto frontier analysis | Completed |
+| Graphical evidence files | 22 |
 | Structured EDA evidence files | 9 |
 | Structured preprocessing evidence files | 6 |
-| Total CSV evidence files | 15 |
+| Structured model training evidence files | 9 |
+| Total CSV evidence files | 24 |
 | Original dataset integrity | Preserved |
+| Final test partition | Reserved |
 
-The coverage result refers to the existing core Python package, not the complete notebook.
+The coverage result refers to the existing core
+Python package, not the complete notebook or
+machine learning experiments.
+
+Notebook operations and analytical experiments
+are validated through assertions, reconciliation
+controls and reproducible evidence.
+
+The original dataset integrity is verified using
+SHA256 hashing.
 
 ## Getting Started
+
+An internet connection is required for initial dataset
+acquisition and dependency installation.
+
+Once the dataset and dependencies are available locally,
+analytical experiments can be executed offline.
 
 ### Clone the repository
 
@@ -299,12 +350,99 @@ An internet connection is required to load the public dataset.
 
 ## Technical Documentation
 
-- [Data Ingestion and Quality](docs/data_quality.md)
-- [Exploratory Data Analysis](docs/exploratory_data_analysis.md)
-- [Data Quality Baseline Evidence](reports/evidence/data_quality_baseline.json)
+| Document | Description |
+|---|---|
+| [Data Ingestion and Quality](docs/data_quality.md) | Dataset ingestion, validation rules and quality controls |
+| [Exploratory Data Analysis](docs/exploratory_data_analysis.md) | Statistical analysis and analytical findings |
+| [Data Preprocessing and Class Imbalance](docs/data_preprocessing.md) | Feature engineering, dataset splitting and resampling |
+| [Machine Learning Model Training](docs/model_training.md) | Classification experiments and comparative evaluation |
+
+### Analytical Evidence
+
+- [Data Quality Baseline](reports/evidence/data_quality_baseline.json)
 - [Structured Analytical Evidence](reports/evidence/)
 - [Graphical Evidence](reports/figures/)
-- [Data Preprocessing and Class Imbalance](docs/data_preprocessing.md)
+- [Complete Jupyter Notebook](notebooks/01_credit_card_fraud_detection.ipynb)
+
+## Machine Learning Experiments
+
+The project implements 17 classification experiments
+using three supervised machine learning algorithms.
+
+| Algorithm | Experiments |
+|---|---:|
+| Logistic Regression | 8 |
+| Random Forest | 4 |
+| XGBoost | 5 |
+| Total | 17 |
+
+### Best Validation Results
+
+| Metric | Score | Model | Strategy |
+|---|---:|---|---|
+| Precision | 94.44% | Random Forest | Oversampling 0.1 |
+| Recall | 84.04% | Logistic Regression | Class Weight |
+| F1 | 82.76% | XGBoost | Weight 10 |
+| ROC AUC | 97.28% | Random Forest | Original |
+| Average Precision | 79.63% | Random Forest | Class Weight |
+
+All experiments were evaluated on the validation
+dataset using a decision threshold of 0.5.
+
+The final test dataset remains reserved.
+
+### Operational Performance
+
+The following results were obtained using the
+validation dataset and a classification threshold
+of 0.5.
+
+| Model | Strategy | Precision | Recall | F1 | Detected Frauds | Missed Frauds | False Positives |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | Original | 87.50% | 52.13% | 65.33% | 49 | 45 | 7 |
+| Logistic Regression | Class Weight | 5.56% | 84.04% | 10.42% | 79 | 15 | 1,343 |
+| Logistic Regression | Oversampling 0.1 | 36.71% | 80.85% | 50.50% | 76 | 18 | 131 |
+| Random Forest | Class Weight | 85.88% | 77.66% | 81.56% | 73 | 21 | 12 |
+| Random Forest | Balanced Subsample | 93.24% | 73.40% | 82.14% | 69 | 25 | 5 |
+| Random Forest | Oversampling 0.1 | 94.44% | 72.34% | 81.93% | 68 | 26 | 4 |
+| XGBoost | Weight 10 | 90.00% | 76.60% | 82.76% | 72 | 22 | 8 |
+| XGBoost | Full Class Weight | 68.18% | 79.79% | 73.53% | 75 | 19 | 35 |
+
+### Key Findings
+
+- XGBoost with Weight 10 achieved the highest F1-score.
+- Random Forest with Class Weight achieved the highest
+  Average Precision.
+- Random Forest with Oversampling 0.1 achieved the
+  highest precision.
+- Four Logistic Regression configurations achieved
+  the highest recall, but generated substantially
+  more false positives.
+- Ensemble models demonstrated favorable trade-offs
+  between fraud detection and false alerts.
+- No final model has been selected.
+
+Model selection will be performed after hyperparameter
+and decision threshold optimization.
+
+The independent test dataset remains reserved
+for final evaluation.
+
+### Model Comparison
+
+![Model comparison](reports/figures/18_all_models_metrics_comparison.png)
+
+### ROC Curve Analysis
+
+![ROC curves](reports/figures/19_roc_curves_top_models.png)
+
+### Precision-Recall Analysis
+
+![Precision-Recall curves](reports/figures/21_precision_recall_top_models.png)
+
+### Technical Documentation
+
+[Machine Learning Model Training](docs/model_training.md)
 
 ## Project Status
 
@@ -315,39 +453,81 @@ An internet connection is required to load the public dataset.
 - [x] Initial automated testing
 - [x] Exploratory data analysis
 - [x] Data preprocessing
+- [x] Data leakage prevention controls
 - [x] Class imbalance strategy preparation
-- [ ] Predictive evaluation of class imbalance strategies
-- [ ] Logistic Regression baseline
-- [ ] Random Forest
-- [ ] XGBoost
-- [ ] Model evaluation
-- [ ] Hyperparameter optimization
+- [x] Predictive evaluation of class imbalance strategies
+- [x] Logistic Regression baseline
+- [x] Logistic Regression experiments
+- [x] Random Forest experiments
+- [x] XGBoost experiments
+- [x] Validation dataset model evaluation
+- [x] Confusion matrix analysis
+- [x] ROC curve analysis
+- [x] Precision-Recall curve analysis
+- [x] Operational performance evaluation
+- [x] Pareto frontier analysis
 - [ ] Decision threshold optimization
+- [ ] Hyperparameter optimization
+- [ ] Final model selection
+- [ ] Independent test dataset evaluation
+- [ ] Feature importance analysis
 - [ ] SHAP model explainability
-- [ ] Final DIO challenge delivery
+- [ ] Model persistence
+- [ ] Final DIO challenge completion
 - [ ] Interactive dashboard
 - [ ] CI/CD integration
 
 
 ## Current Limitations
 
-Machine learning classifiers have not yet been trained.
+The current release includes 17 supervised
+classification experiments using Logistic Regression,
+Random Forest and XGBoost.
 
-The current release focuses on data ingestion,
-data quality, exploratory analysis, feature
-engineering, preprocessing and class imbalance
-strategy preparation.
+All reported predictive performance metrics were
+obtained from the validation dataset.
 
-Random stratified splitting is used for the
-initial experimental design.
+The final test dataset remains reserved and has
+not been used for model performance evaluation.
 
-Predictive performance metrics will be reported
-after model training and independent evaluation.
+The following limitations remain:
+
+- Decision thresholds have not yet been optimized.
+- Hyperparameter optimization has not yet been performed.
+- Final model selection remains pending.
+- Independent test dataset evaluation remains pending.
+- Model explainability using SHAP remains pending.
+- Probability calibration has not yet been evaluated.
+- No production deployment has been implemented.
+
+The dataset represents approximately 48 hours of
+historical transaction activity.
+
+Random stratified splitting is used for the initial
+experimental design. Temporal validation would be
+required to better assess generalization to future
+transactions.
+
+The original dataset was inspected during exploratory
+analysis before splitting. Therefore, the final test
+partition is reserved from model fitting and selection,
+but is not a completely unseen external dataset.
+
+The anonymized PCA features limit direct business
+interpretation of the original transaction attributes.
+
+Class weighting and resampling can affect probability
+calibration and increase the number of false alerts.
+
+Reported training times are environment-dependent
+and may vary between executions.
 
 The reported test coverage applies to the existing
-core Python package. Notebook preprocessing
-operations are validated through assertions
-and reconciliation controls.
+core Python package, not the complete notebook
+or trained machine learning models.
+
+Notebook operations are validated through assertions,
+reconciliation controls and analytical evidence.
 
 
 ## Author
