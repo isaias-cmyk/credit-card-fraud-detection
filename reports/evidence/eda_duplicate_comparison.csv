@@ -1,0 +1,4 @@
+,Original dataset,Without duplicates
+Transactions,284807.0,283726.0
+Fraudulent transactions,492.0,473.0
+Fraud rate (%),0.1727485630620034,0.1667101358352777
