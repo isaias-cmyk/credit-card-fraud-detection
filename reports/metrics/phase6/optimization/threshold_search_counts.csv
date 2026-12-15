@@ -1,0 +1,28 @@
+Model,Strategy,Threshold Scenarios
+Logistic Regression,Class Weight,56713
+Logistic Regression,GridSearch - Class Weight,56717
+Logistic Regression,GridSearch - Original,56749
+Logistic Regression,GridSearch - SMOTE,56724
+Logistic Regression,GridSearch - Undersampling,56733
+Logistic Regression,Original,56749
+Logistic Regression,Oversampling 0.1,56748
+Logistic Regression,Oversampling 1.0,56712
+Logistic Regression,SMOTE 0.1,56749
+Logistic Regression,SMOTE 1.0,56713
+Logistic Regression,Undersampling 0.1,56749
+Logistic Regression,Undersampling 1.0,56733
+Random Forest,Balanced Subsample,1011
+Random Forest,Class Weight,2043
+Random Forest,GridSearch - Class Weight,50091
+Random Forest,GridSearch - Original,886
+Random Forest,GridSearch - Oversampling 0.1,1021
+Random Forest,Original,45997
+Random Forest,Oversampling 0.1,35964
+XGBoost,Full Class Weight,55210
+XGBoost,GridSearch - Class Weight,54528
+XGBoost,GridSearch - Original,55842
+XGBoost,GridSearch - Oversampling 0.1,53816
+XGBoost,Original,55595
+XGBoost,Oversampling 0.1,53452
+XGBoost,Weight 10,54285
+XGBoost,Weight 100,55084

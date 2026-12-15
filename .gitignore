@@ -38,6 +38,12 @@ data/processed/*
 models/*
 !models/.gitkeep
 
+# Local model checkpoints and serialized artifacts
+/artifacts/checkpoints/
+*.joblib
+*.pkl
+*.pickle
+
 # Logs
 *.log
 

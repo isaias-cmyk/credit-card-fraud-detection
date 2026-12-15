@@ -1,0 +1,30 @@
+Evidence,Expected Rows,Actual Rows,Columns,Status
+Environment Summary,12,12,4,PASSED
+Frozen Components,3,3,7,PASSED
+Feature Mapping,30,30,2,PASSED
+Native Importance,90,90,7,PASSED
+Permutation Baselines,3,3,5,PASSED
+Permutation Importance,180,180,12,PASSED
+Permutation Summary,6,6,8,PASSED
+Importance Comparison,90,90,10,PASSED
+Importance Agreement,9,9,8,PASSED
+SHAP Sample Summary,3,3,7,PASSED
+SHAP Transform Summary,4,4,6,PASSED
+SHAP Explainer Summary,2,2,9,PASSED
+SHAP Execution Summary,4,4,8,PASSED
+SHAP Additivity Summary,4,4,11,PASSED
+Global SHAP Importance,120,120,14,PASSED
+SHAP Population Comparison,60,60,10,PASSED
+SHAP Population Agreement,2,2,5,PASSED
+SHAP Method Comparison,60,60,14,PASSED
+SHAP Method Agreement,6,6,7,PASSED
+SHAP Dependence,16,16,13,PASSED
+Local Sample Summary,4,4,3,PASSED
+Local Case Summary,4,4,11,PASSED
+Local Case Contributions,120,120,8,PASSED
+Local Reconstruction Summary,198,198,4,PASSED
+Error Score Summary,4,4,15,PASSED
+Error Feature Summary,120,120,11,PASSED
+Error Contribution Summary,4,4,9,PASSED
+Error Feature Comparison,60,60,14,PASSED
+Error Difference Validation,2,2,6,PASSED

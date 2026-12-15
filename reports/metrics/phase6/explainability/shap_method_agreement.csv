@@ -1,0 +1,7 @@
+Role,Method,Compared With,Spearman Correlation,Common Top 10 Features,Top 10 Agreement (%),Common Features
+Champion,Native,Global SHAP,0.9510567296996663,9,90,"V10, V11, V12, V14, V16, V17, V3, V4, V7"
+Champion,Permutation AP,Global SHAP,0.6689655172413793,8,80,"V10, V11, V12, V14, V16, V3, V4, V9"
+Champion,Permutation F2,Global SHAP,0.6374960433925713,9,90,"V10, V11, V12, V14, V16, V17, V3, V4, V7"
+Challenger 2,Native,Global SHAP,0.6173526140155728,8,80,"V10, V12, V14, V17, V19, V3, V4, V8"
+Challenger 2,Permutation AP,Global SHAP,0.4616240266963292,7,70,"V10, V12, V14, V19, V26, V3, V4"
+Challenger 2,Permutation F2,Global SHAP,0.5762297477189237,6,60,"V10, V11, V12, V14, V3, V4"

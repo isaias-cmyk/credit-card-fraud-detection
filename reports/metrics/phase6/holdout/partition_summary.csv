@@ -1,0 +1,4 @@
+Partition,Rows,Features,Legitimate,Frauds,Status
+train,170235,30,169951,284,PASSED
+validation,56745,30,56651,94,PASSED
+test,56746,30,56651,95,PASSED

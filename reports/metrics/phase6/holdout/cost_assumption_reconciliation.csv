@@ -1,0 +1,5 @@
+Scenario,Validation FP Cost,Validation FN Cost,Holdout FP Cost,Holdout FN Cost,FP Cost Difference,FN Cost Difference,FN to FP Ratio,Status
+Conservative,20,100,20,100,0,0,5.0,PASSED
+Balanced,20,500,20,500,0,0,25.0,PASSED
+Fraud Priority,20,1000,20,1000,0,0,50.0,PASSED
+High Fraud Risk,20,5000,20,5000,0,0,250.0,PASSED

@@ -1,0 +1,4 @@
+Role,Model,Strategy,Threshold,Threshold Hex,Status
+Champion,Random Forest,GridSearch - Oversampling 0.1,0.5024369269026271,0x1.013f69b2b2f51p-1,PASSED
+Challenger 1,Random Forest,Oversampling 0.1,0.47946335152439107,0x1.eaf870d9b6143p-2,PASSED
+Challenger 2,XGBoost,Oversampling 0.1,0.4954429864883423,0x1.fb55680000000p-2,PASSED

@@ -1,0 +1,11 @@
+Model,Strategy,CV Fields,Parameter Combinations,Status
+Logistic Regression,Original,62,4,PASSED
+Logistic Regression,Class Weight,62,4,PASSED
+Logistic Regression,SMOTE,63,8,PASSED
+Logistic Regression,Undersampling,63,8,PASSED
+Random Forest,Original,64,8,PASSED
+Random Forest,Class Weight,64,8,PASSED
+Random Forest,Oversampling 0.1,64,8,PASSED
+XGBoost,Original,63,4,PASSED
+XGBoost,Class Weight,63,6,PASSED
+XGBoost,Oversampling 0.1,63,4,PASSED

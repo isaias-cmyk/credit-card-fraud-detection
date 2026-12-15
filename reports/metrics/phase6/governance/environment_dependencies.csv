@@ -1,0 +1,13 @@
+Package,Expected Version,Installed Version,Status
+numpy,2.4.6,2.4.6,PASSED
+pandas,3.1.2,3.1.2,PASSED
+scipy,1.17.1,1.17.1,PASSED
+scikit-learn,1.9.1,1.9.1,PASSED
+imbalanced-learn,0.14.2,0.14.2,PASSED
+xgboost,3.2.0,3.2.0,PASSED
+joblib,1.6.0,1.6.0,PASSED
+shap,0.51.0,0.51.0,PASSED
+numba,0.68.1,0.68.1,PASSED
+llvmlite,0.50.0,0.50.0,PASSED
+slicer,0.0.8,0.0.8,PASSED
+tqdm,4.70.1,4.70.1,PASSED

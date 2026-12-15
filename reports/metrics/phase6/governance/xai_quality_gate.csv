@@ -1,0 +1,27 @@
+Control,Status
+Native Feature Importance,PASSED
+Permutation Feature Importance,PASSED
+Importance Method Comparison,PASSED
+Importance Agreement,PASSED
+Global SHAP Objects,PASSED
+Global SHAP Additivity,PASSED
+Global SHAP Importance,PASSED
+SHAP Population Comparison,PASSED
+SHAP Method Comparison,PASSED
+SHAP Dependence Analysis,PASSED
+Local SHAP Observations,PASSED
+Local SHAP Contributions,PASSED
+Local SHAP Additivity,PASSED
+Retrospective Error Analysis,PASSED
+Correct vs Error Comparison,PASSED
+Aggregated Score Reconciliation,PASSED
+Total SHAP Contributions,PASSED
+Structured Evidence,PASSED
+Graphical Evidence,PASSED
+Historical Figure Integrity,PASSED
+Checkpoint Integrity,PASSED
+Raw Dataset Integrity,PASSED
+Holdout Results,PASSED
+Frozen Thresholds,PASSED
+Holdout Probability Integrity,PASSED
+Holdout Prediction Integrity,PASSED

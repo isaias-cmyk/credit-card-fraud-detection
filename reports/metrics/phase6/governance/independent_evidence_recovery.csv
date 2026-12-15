@@ -1,0 +1,24 @@
+Table,Original Rows,Recovered Rows,Columns,Status
+consolidated_default_results,27,27,15,PASSED
+consolidated_cv_results,62,62,69,PASSED
+consolidated_cv_best_summary,10,10,18,PASSED
+consolidated_threshold_results,1255614,1255614,12,PASSED
+consolidated_threshold_counts,27,27,3,PASSED
+consolidated_best_f1,27,27,12,PASSED
+consolidated_best_f2,27,27,12,PASSED
+consolidated_target_results,0,0,12,PASSED
+consolidated_precision_constrained,27,27,12,PASSED
+consolidated_recall_constrained,27,27,12,PASSED
+global_pareto_points,27,27,2,PASSED
+global_pareto_results,32,32,12,PASSED
+global_cost_results,5,5,16,PASSED
+global_cost_comparison,4,4,5,PASSED
+final_candidate_summary,6,6,12,PASSED
+frozen_selection_summary,3,3,13,PASSED
+frozen_validation_results,3,3,10,PASSED
+frozen_parameter_summary,3,3,6,PASSED
+threshold_comparison_results,34,34,17,PASSED
+threshold_grid_results,1683,1683,15,PASSED
+all_model_results,17,17,14,PASSED
+roc_summary,17,17,3,PASSED
+pr_summary,17,17,3,PASSED

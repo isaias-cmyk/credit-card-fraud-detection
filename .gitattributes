@@ -1,0 +1,5 @@
+# Preserve audited Phase 6 evidence byte-for-byte.
+reports/metrics/phase6/** -text
+
+# Preserve binary graphical evidence.
+*.png binary

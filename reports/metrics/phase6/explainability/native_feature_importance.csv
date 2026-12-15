@@ -1,0 +1,91 @@
+Role,Model,Feature,Importance Method,Importance,Importance (%),Rank
+Challenger 1,Random Forest,V14,Mean Decrease in Impurity,0.22477657120807498,22.4776571208075,1
+Challenger 1,Random Forest,V12,Mean Decrease in Impurity,0.1523318696858835,15.233186968588349,2
+Challenger 1,Random Forest,V17,Mean Decrease in Impurity,0.11819373288218483,11.819373288218484,3
+Challenger 1,Random Forest,V10,Mean Decrease in Impurity,0.09890255044426598,9.890255044426597,4
+Challenger 1,Random Forest,V11,Mean Decrease in Impurity,0.07317627863839034,7.317627863839034,5
+Challenger 1,Random Forest,V3,Mean Decrease in Impurity,0.053539008562532395,5.353900856253239,6
+Challenger 1,Random Forest,V4,Mean Decrease in Impurity,0.040554692310799105,4.05546923107991,7
+Challenger 1,Random Forest,V7,Mean Decrease in Impurity,0.03960727455941485,3.9607274559414853,8
+Challenger 1,Random Forest,V16,Mean Decrease in Impurity,0.03585269157624344,3.585269157624344,9
+Challenger 1,Random Forest,V18,Mean Decrease in Impurity,0.02304583942634251,2.3045839426342507,10
+Challenger 1,Random Forest,V9,Mean Decrease in Impurity,0.020766834262008742,2.076683426200874,11
+Challenger 1,Random Forest,V2,Mean Decrease in Impurity,0.014704259886134287,1.4704259886134285,12
+Challenger 1,Random Forest,V27,Mean Decrease in Impurity,0.01052569250271291,1.052569250271291,13
+Challenger 1,Random Forest,V6,Mean Decrease in Impurity,0.01028194021475326,1.028194021475326,14
+Challenger 1,Random Forest,V5,Mean Decrease in Impurity,0.008916426703483107,0.8916426703483107,15
+Challenger 1,Random Forest,V19,Mean Decrease in Impurity,0.007344628265310804,0.7344628265310804,16
+Challenger 1,Random Forest,Amount,Mean Decrease in Impurity,0.006996851749442326,0.6996851749442325,17
+Challenger 1,Random Forest,V26,Mean Decrease in Impurity,0.006396674586983653,0.6396674586983653,18
+Challenger 1,Random Forest,V20,Mean Decrease in Impurity,0.00593419268744442,0.5934192687444421,19
+Challenger 1,Random Forest,V22,Mean Decrease in Impurity,0.005802401990916574,0.5802401990916574,20
+Challenger 1,Random Forest,V1,Mean Decrease in Impurity,0.005748301109593599,0.5748301109593599,21
+Challenger 1,Random Forest,V28,Mean Decrease in Impurity,0.005115035390998678,0.5115035390998678,22
+Challenger 1,Random Forest,V21,Mean Decrease in Impurity,0.004532689217607585,0.4532689217607585,23
+Challenger 1,Random Forest,V15,Mean Decrease in Impurity,0.004384405627338521,0.43844056273385207,24
+Challenger 1,Random Forest,V13,Mean Decrease in Impurity,0.004282382550881647,0.4282382550881647,25
+Challenger 1,Random Forest,V8,Mean Decrease in Impurity,0.004013357390887597,0.4013357390887597,26
+Challenger 1,Random Forest,Time,Mean Decrease in Impurity,0.00374500838651344,0.374500838651344,27
+Challenger 1,Random Forest,V24,Mean Decrease in Impurity,0.00356412936832719,0.356412936832719,28
+Challenger 1,Random Forest,V23,Mean Decrease in Impurity,0.003522972322123138,0.3522972322123138,29
+Challenger 1,Random Forest,V25,Mean Decrease in Impurity,0.0034413064924064735,0.34413064924064735,30
+Challenger 2,XGBoost,V14,Estimator default,0.436820924282074,43.6820924282074,1
+Challenger 2,XGBoost,V10,Estimator default,0.16429241001605988,16.429241001605988,2
+Challenger 2,XGBoost,V17,Estimator default,0.05007191002368927,5.007191002368927,3
+Challenger 2,XGBoost,V4,Estimator default,0.035125862807035446,3.5125862807035446,4
+Challenger 2,XGBoost,V12,Estimator default,0.024317089468240738,2.431708946824074,5
+Challenger 2,XGBoost,V20,Estimator default,0.019180767238140106,1.9180767238140106,6
+Challenger 2,XGBoost,V18,Estimator default,0.01789056695997715,1.789056695997715,7
+Challenger 2,XGBoost,V8,Estimator default,0.01656382717192173,1.656382717192173,8
+Challenger 2,XGBoost,V3,Estimator default,0.016031792387366295,1.6031792387366295,9
+Challenger 2,XGBoost,V19,Estimator default,0.015917766839265823,1.5917766839265823,10
+Challenger 2,XGBoost,V25,Estimator default,0.015401389449834824,1.5401389449834824,11
+Challenger 2,XGBoost,V9,Estimator default,0.01323491521179676,1.323491521179676,12
+Challenger 2,XGBoost,Amount,Estimator default,0.013200567103922367,1.3200567103922367,13
+Challenger 2,XGBoost,V23,Estimator default,0.01298105251044035,1.298105251044035,14
+Challenger 2,XGBoost,V11,Estimator default,0.012847007252275944,1.2847007252275944,15
+Challenger 2,XGBoost,V15,Estimator default,0.012374666519463062,1.2374666519463062,16
+Challenger 2,XGBoost,V6,Estimator default,0.01189475879073143,1.189475879073143,17
+Challenger 2,XGBoost,V13,Estimator default,0.011538892053067684,1.1538892053067684,18
+Challenger 2,XGBoost,V22,Estimator default,0.011441783048212528,1.1441783048212528,19
+Challenger 2,XGBoost,V5,Estimator default,0.010557817295193672,1.0557817295193672,20
+Challenger 2,XGBoost,V7,Estimator default,0.010448762215673923,1.0448762215673923,21
+Challenger 2,XGBoost,V26,Estimator default,0.010199062526226044,1.0199062526226044,22
+Challenger 2,XGBoost,V16,Estimator default,0.009348495863378048,0.9348495863378048,23
+Challenger 2,XGBoost,V21,Estimator default,0.007974354550242424,0.7974354550242424,24
+Challenger 2,XGBoost,V1,Estimator default,0.007814155891537666,0.7814155891537666,25
+Challenger 2,XGBoost,V28,Estimator default,0.007322381250560284,0.7322381250560284,26
+Challenger 2,XGBoost,V27,Estimator default,0.007106937933713198,0.7106937933713198,27
+Challenger 2,XGBoost,V24,Estimator default,0.006868234369903803,0.6868234369903803,28
+Challenger 2,XGBoost,Time,Estimator default,0.005782989785075188,0.5782989785075188,29
+Challenger 2,XGBoost,V2,Estimator default,0.0054489122703671455,0.5448912270367146,30
+Champion,Random Forest,V14,Mean Decrease in Impurity,0.20397225928214519,20.397225928214517,1
+Champion,Random Forest,V17,Mean Decrease in Impurity,0.1510780571448775,15.107805714487748,2
+Champion,Random Forest,V12,Mean Decrease in Impurity,0.11035429156123075,11.035429156123074,3
+Champion,Random Forest,V10,Mean Decrease in Impurity,0.09849398633475205,9.849398633475206,4
+Champion,Random Forest,V11,Mean Decrease in Impurity,0.08232986302163985,8.232986302163985,5
+Champion,Random Forest,V3,Mean Decrease in Impurity,0.05703480569783075,5.703480569783075,6
+Champion,Random Forest,V16,Mean Decrease in Impurity,0.05534343505063325,5.534343505063325,7
+Champion,Random Forest,V4,Mean Decrease in Impurity,0.040666043222891544,4.066604322289154,8
+Champion,Random Forest,V7,Mean Decrease in Impurity,0.030187563211651218,3.018756321165122,9
+Champion,Random Forest,V18,Mean Decrease in Impurity,0.021676819674076284,2.1676819674076286,10
+Champion,Random Forest,V9,Mean Decrease in Impurity,0.017787145280793996,1.7787145280793997,11
+Champion,Random Forest,V2,Mean Decrease in Impurity,0.01537412811801658,1.537412811801658,12
+Champion,Random Forest,V6,Mean Decrease in Impurity,0.01293907163348015,1.293907163348015,13
+Champion,Random Forest,V27,Mean Decrease in Impurity,0.008959995567756321,0.8959995567756321,14
+Champion,Random Forest,V5,Mean Decrease in Impurity,0.008586889701170771,0.8586889701170771,15
+Champion,Random Forest,V19,Mean Decrease in Impurity,0.008318833427834871,0.8318833427834871,16
+Champion,Random Forest,Amount,Mean Decrease in Impurity,0.007550432452692856,0.7550432452692856,17
+Champion,Random Forest,V1,Mean Decrease in Impurity,0.00727897212387934,0.727897212387934,18
+Champion,Random Forest,V26,Mean Decrease in Impurity,0.007129931463661618,0.7129931463661617,19
+Champion,Random Forest,V21,Mean Decrease in Impurity,0.006005482213407049,0.600548221340705,20
+Champion,Random Forest,V15,Mean Decrease in Impurity,0.00594270372018038,0.594270372018038,21
+Champion,Random Forest,V20,Mean Decrease in Impurity,0.005614996123587561,0.5614996123587561,22
+Champion,Random Forest,V22,Mean Decrease in Impurity,0.005576379368696839,0.5576379368696839,23
+Champion,Random Forest,V13,Mean Decrease in Impurity,0.005505790931381023,0.5505790931381023,24
+Champion,Random Forest,V8,Mean Decrease in Impurity,0.005101540581417555,0.5101540581417554,25
+Champion,Random Forest,Time,Mean Decrease in Impurity,0.004886629168642287,0.4886629168642287,26
+Champion,Random Forest,V28,Mean Decrease in Impurity,0.0042252494958132025,0.42252494958132025,27
+Champion,Random Forest,V25,Mean Decrease in Impurity,0.004087914190969558,0.40879141909695577,28
+Champion,Random Forest,V24,Mean Decrease in Impurity,0.004069794708123708,0.4069794708123708,29
+Champion,Random Forest,V23,Mean Decrease in Impurity,0.003920995526766047,0.3920995526766047,30
